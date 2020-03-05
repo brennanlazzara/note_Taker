@@ -27,6 +27,8 @@ Please make sure to update tests as appropriate.
 ## Link
 https://github.com/brennanlazzara/note_Taker
 
+https://brennanlazzara.github.io/note_Taker/
+
 ## Commands to run program
 ```
 npm i (install the program)
